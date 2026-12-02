@@ -4,6 +4,10 @@
 ![Flathub Downloads](https://img.shields.io/flathub/downloads/org.duckdns.bugfreeblog.mldonkeynext?style=for-the-badge&logoColor=c01d5c&logo=flathub&color=c01d5c&label=flathub)
 ![GitHub Downloads (all assets, all releases)](https://img.shields.io/github/downloads/carlonluca/mldonkey-next/total?style=for-the-badge&logoColor=c01d5c&logo=github&color=c01d5c&label=github)
 
+<p align="center">
+  <img src="icons/icon_3d.webp" alt="logo" width="30%"/>
+</p>
+
 ## Table of Contents
 - [Changelog](#changelog)
 - [Introduction](#introduction)
