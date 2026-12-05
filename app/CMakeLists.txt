@@ -125,8 +125,13 @@ qt_add_qml_module(mldonkey-next
         android/gradlew
         android/gradlew.bat
         resources/icon.svg
-        RESOURCES android/res/values/styles.xml
-        RESOURCES android/res/values/colors.xml
+        RESOURCES
+            android/res/values/styles.xml
+            android/res/values/colors.xml
+            android/res/mipmap-anydpi-v26/ic_launcher.xml
+            android/res/mipmap-anydpi-v26/ic_launcher_round.xml
+            android/res/drawable/ic_launcher_background.xml
+            android/res/drawable-nodpi/ic_launcher_foreground.png
 )
 
 # Build this file using the build_angular_resources.sh script.
@@ -150,6 +155,7 @@ set_target_properties(mldonkey-next PROPERTIES
     QT_ANDROID_PACKAGE_NAME "luke.mldonkeynext"
     QT_ANDROID_VERSION_CODE 011000
     QT_ANDROID_VERSION_NAME "1.10.0"
+    QT_ANDROID_APP_ICON "@mipmap/ic_launcher"
 )
 
 target_include_directories(mldonkey-next PRIVATE

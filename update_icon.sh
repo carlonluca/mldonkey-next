@@ -10,6 +10,7 @@ inkscape $SOURCE_ICON_FULL --export-filename=app/android/res/drawable-hdpi/icon.
 inkscape $SOURCE_ICON_FULL --export-filename=app/android/res/drawable-xhdpi/icon.png --export-width=96 --export-height=96 --export-type=png --export-dpi=300 --export-background-opacity=0
 inkscape $SOURCE_ICON_FULL --export-filename=app/android/res/drawable-xxhdpi/icon.png --export-width=144 --export-height=144 --export-type=png --export-dpi=300 --export-background-opacity=0
 inkscape $SOURCE_ICON_FULL --export-filename=app/android/res/drawable-xxxhdpi/icon.png --export-width=192 --export-height=192 --export-type=png --export-dpi=300 --export-background-opacity=0
+inkscape "icon_foreground.svg" --export-filename=app/android/res/drawable-nodpi/ic_launcher_foreground.png --export-width=432 --export-height=432 --export-type=png --export-dpi=300 --export-background-opacity=0
 
 # AppImage
 inkscape $SOURCE_ICON --export-filename=app/appimage/ --export-width=256 --export-height=256 --export-type=png --export-dpi=300 --export-background-opacity=0
