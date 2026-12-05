@@ -8,7 +8,7 @@
    version="1.1"
    id="svg1"
    inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
-   sodipodi:docname="icon_foreground.svg"
+   sodipodi:docname="icon_square.svg"
    xml:space="preserve"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
@@ -25,7 +25,7 @@
      inkscape:deskcolor="#d1d1d1"
      inkscape:document-units="mm"
      inkscape:zoom="0.68738183"
-     inkscape:cx="752.12928"
+     inkscape:cx="753.58407"
      inkscape:cy="717.21419"
      inkscape:window-width="3072"
      inkscape:window-height="1700"
@@ -55,12 +55,12 @@
      id="layer1"><rect
        style="fill:url(#linearGradient2);stroke-width:1.32292;stroke-linejoin:bevel"
        id="rect1"
-       width="351.42706"
+       width="351.427"
        height="355.27621"
        x="40.286469"
        y="38.361893"
-       rx="20"
-       ry="20" /><image
+       rx="50"
+       ry="50" /><image
        width="270.13766"
        height="284.02539"
        preserveAspectRatio="none"
