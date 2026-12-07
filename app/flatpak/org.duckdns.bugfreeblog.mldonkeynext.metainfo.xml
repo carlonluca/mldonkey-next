@@ -50,9 +50,24 @@
     </branding>
 
     <releases>
-            <release version="1.9.0" date="2026-08-22">
+        <release version="1.11.0" date="2026-12-07">
             <description>
-                <p>Updated Qt.</p>
+                <p>Fixed icons.</p>
+            </description>
+        </release>
+        <release version="1.11.0" date="2026-12-05">
+            <description>
+                <p>Updated icons.</p>
+            </description>
+        </release>
+        <release version="1.10.0" date="2026-11-15">
+            <description>
+                <p>Updated Qt to 6.12.0.</p>
+            </description>
+        </release>
+        <release version="1.9.0" date="2026-08-22">
+            <description>
+                <p>Updated Qt to 6.11.0.</p>
             </description>
         </release>
         <release version="1.8.0" date="2026-06-01">
