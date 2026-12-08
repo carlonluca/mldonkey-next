@@ -50,6 +50,11 @@
     </branding>
 
     <releases>
+        <release version="1.11.2" date="2026-12-08">
+            <description>
+                <p>Updates to the Android icons.</p>
+            </description>
+        </release>
         <release version="1.11.1" date="2026-12-08">
             <description>
                 <p>Fixed icons.</p>

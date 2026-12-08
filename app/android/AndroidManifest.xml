@@ -1,5 +1,5 @@
 <?xml version='1.0'?>
-<manifest android:installLocation="auto" android:targetSandboxVersion="1" android:versionCode="011101" android:versionName="1.11.1" xmlns:android="http://schemas.android.com/apk/res/android">
+<manifest android:installLocation="auto" android:targetSandboxVersion="1" android:versionCode="011102" android:versionName="1.11.2" xmlns:android="http://schemas.android.com/apk/res/android">
     <!-- %%INSERT_PERMISSIONS -->
     <supports-screens android:anyDensity="true" android:largeScreens="true" android:normalScreens="true" android:smallScreens="true"/>
     <!--%%INSERT_FEATURES-->
