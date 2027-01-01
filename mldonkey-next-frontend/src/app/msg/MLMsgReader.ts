@@ -294,7 +294,7 @@ export class MLBufferUtils {
         consumed += consumedConnState
 
         let rank = 0
-        let consumedRank = 0
+        let consumedRank
         switch (connState) {
             case MLHostConnState.S_CONNECTED_DOWNLOADING:
             case MLHostConnState.S_CONNECTED_AND_QUEUED:

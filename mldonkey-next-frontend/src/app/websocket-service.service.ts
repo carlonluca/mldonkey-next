@@ -111,7 +111,6 @@ export class WebSocketService {
         this.buffer = MLUtils.concatArrayBuffers(this.buffer, data)
         wsLogger.debug('<-' , MLUtils.buf2hex(this.buffer))
 
-        // eslint-disable-next-line no-constant-condition
         while (true) {
             const [msg, consumed, tryAgain] = WebSocketService.processBuffer(this.buffer, this.protocol)
             this.buffer = this.buffer.slice(consumed)
@@ -181,7 +180,7 @@ export class WebSocketService {
             buffer = buffer.slice(SIZE_HEADER)
 
             const data = buffer.slice(0, size)
-            buffer = buffer.slice(size)
+            //buffer = buffer.slice(size)
             switch (opcode) {
             case MLMessageTypeFrom.T_CORE_PROTOCOL:
                 return [MLMessageCoreProtocol.fromBuffer(data), size + SIZE_HEADER, true]

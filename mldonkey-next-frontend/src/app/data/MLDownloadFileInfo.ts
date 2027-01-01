@@ -63,7 +63,6 @@ export namespace MLMsgFromDownloadState {
     }
 }
 
-// eslint-disable-next-line @typescript-eslint/no-namespace
 export enum MLFormat {
     F_UNKNOWN = 0,
     F_GENERIC = 1,
@@ -103,7 +102,6 @@ export class MLMsgDownloadElement implements MLUPdateable<MLMsgDownloadElement> 
         public fileGroup: string
         ) { }
 
-    // eslint-disable-next-line @typescript-eslint/no-unused-vars, @typescript-eslint/no-empty-function
     update(update: MLMsgDownloadElement): void {
         this.netId = update.netId
         this.names = [...update.names] // TODO: reimplement
@@ -158,7 +156,7 @@ export class MLMsgDownloadElement implements MLUPdateable<MLMsgDownloadElement> 
             chunksAge.push(reader.takeInt32())
         const age = reader.takeInt32()
         const format = reader.takeInt8()
-        let formatInfo = ""
+        let formatInfo
         switch (format) {
             case 1: {
                 const a = reader.takeString()

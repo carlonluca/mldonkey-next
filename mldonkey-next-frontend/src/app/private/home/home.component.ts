@@ -104,7 +104,6 @@ export class HomeComponent {
     version = packageJson.version
     versionAngular = VERSION
 
-    // eslint-disable-next-line @typescript-eslint/no-unused-vars
     constructor() {
         this.subscriptions.add(
             this.uiService.mobileLayout.observable.subscribe(() => this.refreshOpenedState())

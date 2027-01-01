@@ -41,13 +41,10 @@
   },
   "devDependencies": {
     "@angular-eslint/builder": "^22.9.1",
-    "@angular-eslint/eslint-plugin": "^22.9.1",
-    "@angular-eslint/eslint-plugin-template": "^22.9.1",
-    "@angular-eslint/schematics": "^22.9.1",
-    "@angular-eslint/template-parser": "^22.9.1",
     "@angular/build": "^22.3.2",
     "@angular/cli": "^22.3.2",
     "@angular/compiler-cli": "^22.3.4",
+    "@eslint/js": "^10.0.1",
     "@types/blob-to-buffer": "^1.2.2",
     "@types/country-flag-icons": "1.6.20",
     "@types/jasmine": "~7.0.0",
@@ -58,6 +55,7 @@
     "@typescript-eslint/types": "^8.79.0",
     "@typescript-eslint/utils": "^8.79.0",
     "angular-build-info": "^2.0.1",
+    "angular-eslint": "^22.9.1",
     "eslint": "^10.17.0",
     "istanbul-lib-instrument": "^6.0.3",
     "jasmine-core": "~7.1.0",
@@ -67,6 +65,7 @@
     "karma-jasmine": "~5.1.0",
     "karma-jasmine-html-reporter": "~2.3.0",
     "typescript": "6.0.3",
+    "typescript-eslint": "^8.79.0",
     "vitest": "^5.0.0"
   }
 }

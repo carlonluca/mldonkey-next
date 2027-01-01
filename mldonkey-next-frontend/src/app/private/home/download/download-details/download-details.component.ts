@@ -28,7 +28,7 @@ import { ActivatedRoute } from '@angular/router'
 import { MLNetworkManager } from 'src/app/core/MLNetworkManager'
 import { MLSubscriptionSet } from 'src/app/core/MLSubscriptionSet'
 import { MLUtils } from 'src/app/core/MLUtils'
-import { MLFormat, MLMsgDownloadElement, MLMsgFromDownloadState } from 'src/app/data/MLDownloadFileInfo'
+import { MLMsgDownloadElement, MLMsgFromDownloadState } from 'src/app/data/MLDownloadFileInfo'
 import { DownloadingFilesService } from 'src/app/services/downloading-files.service'
 import { WebSocketService } from 'src/app/websocket-service.service'
 
