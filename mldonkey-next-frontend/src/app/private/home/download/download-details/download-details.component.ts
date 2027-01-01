@@ -237,7 +237,8 @@ export class DownloadDetailsComponent implements OnInit, OnDestroy {
     }
 
     computeFormatString(item: MLMsgDownloadElement | null): string[] {
-        return this.checkNull(item, item => {
+        // Format is hardly useful nowadays.
+        /*return this.checkNull(item, item => {
             switch (item.format) {
             case MLFormat.F_GENERIC:
                 return [ "Generic format: " + item.formatInfo ]
@@ -251,7 +252,9 @@ export class DownloadDetailsComponent implements OnInit, OnDestroy {
             default:
                 return [ "Unknown format" ]
             }
-        }, [ "-" ])
+        }, [ "-" ])*/
+
+        return this.checkNull(item, item => [ item.fileFormat ], [ "-" ])
     }
 
     computeLastSeen(item: MLMsgDownloadElement | null): string {
