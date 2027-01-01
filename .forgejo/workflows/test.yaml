@@ -24,6 +24,21 @@ jobs:
           bash nodesource_setup.sh
           apt-get update
           apt-get install -y nodejs
+      
+      - name: Build backend
+        working-directory: mldonkey-next-backend
+        run: |
+          npm config set fetch-timeout 600000
+          npm i --maxsockets 1
+          npm run build
+          npm run lint
+
+      - name: Build frontend
+        working-directory: mldonkey-next-frontend
+        run: |
+          npm i --maxsockets 1
+          npm run lint
+          npm run build
 
       - name: Build angular resources
         working-directory: app
