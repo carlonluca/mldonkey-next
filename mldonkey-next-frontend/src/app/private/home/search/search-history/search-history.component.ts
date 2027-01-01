@@ -22,7 +22,7 @@
  * Date:    2025.05.26
  */
 
-import { Component, OnDestroy, OnInit, inject } from '@angular/core'
+import { Component, OnDestroy, OnInit, inject, ChangeDetectionStrategy } from '@angular/core'
 import { MatTableDataSource } from '@angular/material/table'
 import { faMagnifyingGlass } from '@fortawesome/free-solid-svg-icons'
 import { MLSubscriptionSet } from 'src/app/core/MLSubscriptionSet'
@@ -33,6 +33,7 @@ import { SearchesService } from 'src/app/services/searches.service'
     selector: 'app-search-history',
     templateUrl: './search-history.component.html',
     styleUrl: './search-history.component.scss',
+    changeDetection: ChangeDetectionStrategy.Eager,
     standalone: false
 })
 export class SearchHistoryComponent implements OnInit, OnDestroy {

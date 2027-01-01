@@ -22,11 +22,12 @@
  * Date:    2025.09.08
  */
 
-import { Component } from '@angular/core'
+import { Component, ChangeDetectionStrategy } from '@angular/core'
 
 @Component({
   selector: 'app-auth-failed-dialog',
   standalone: false,
+  changeDetection: ChangeDetectionStrategy.Eager,
   template: `
     <h1 mat-dialog-title>Authentication failed</h1>
     <div mat-dialog-content>

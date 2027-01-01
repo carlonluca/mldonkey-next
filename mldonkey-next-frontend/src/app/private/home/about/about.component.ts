@@ -1,4 +1,4 @@
-import { Component, inject, VERSION } from '@angular/core'
+import { Component, inject, VERSION, ChangeDetectionStrategy } from '@angular/core'
 import { MatButtonModule } from '@angular/material/button'
 import { MatDivider } from '@angular/material/divider'
 import { UiServiceService } from 'src/app/services/ui-service.service'
@@ -27,6 +27,7 @@ import { MLUtils } from 'src/app/core/MLUtils'
         CommonModule
     ],
     templateUrl: './about.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
     styleUrl: './about.component.scss'
 })
 export class AboutComponent {

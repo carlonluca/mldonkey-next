@@ -22,7 +22,7 @@
  * Date:    2025.02.25
  */
 
-import { AfterViewInit, Component, OnDestroy, OnInit, ViewChild, inject } from '@angular/core'
+import { AfterViewInit, Component, OnDestroy, OnInit, ViewChild, inject, ChangeDetectionStrategy } from '@angular/core'
 import { MatMenuTrigger } from '@angular/material/menu'
 import { MatSort, MatSortable, Sort } from '@angular/material/sort'
 import { MatTableDataSource } from '@angular/material/table'
@@ -41,6 +41,7 @@ import { faShareNodes } from '@fortawesome/free-solid-svg-icons'
     selector: 'app-sharedfiles',
     templateUrl: './sharedfiles.component.html',
     styleUrl: './sharedfiles.component.scss',
+    changeDetection: ChangeDetectionStrategy.Eager,
     standalone: false
 })
 export class SharedFilesComponent implements AfterViewInit, OnInit, OnDestroy {

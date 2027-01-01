@@ -22,7 +22,7 @@
  * Date:    2025.01.03
  */
 
-import { Component, ElementRef, ViewChild } from '@angular/core'
+import { Component, ElementRef, ViewChild, ChangeDetectionStrategy } from '@angular/core'
 import { faArrowUp, faPersonWalkingArrowRight } from '@fortawesome/free-solid-svg-icons'
 import { ScrollToBottomDirective } from 'src/app/private/home/corelogs/scroll'
 
@@ -30,6 +30,7 @@ import { ScrollToBottomDirective } from 'src/app/private/home/corelogs/scroll'
     selector: 'app-follow-content-view',
     templateUrl: './follow-content-view.component.html',
     styleUrl: './follow-content-view.component.scss',
+    changeDetection: ChangeDetectionStrategy.Eager,
     standalone: false
 })
 export class FollowContentViewComponent {

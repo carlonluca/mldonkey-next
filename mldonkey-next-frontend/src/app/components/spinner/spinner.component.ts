@@ -22,7 +22,7 @@
  * Date: 14.08.2023
  */
 
-import { Component, OnInit, OnDestroy, inject } from '@angular/core'
+import { Component, OnInit, OnDestroy, inject, ChangeDetectionStrategy } from '@angular/core'
 import { Subscription } from 'rxjs'
 import { SpinnerService } from '../../services/spinner.service'
 
@@ -30,6 +30,7 @@ import { SpinnerService } from '../../services/spinner.service'
     selector: 'app-spinner',
     templateUrl: './spinner.component.html',
     styleUrls: ['./spinner.component.scss'],
+    changeDetection: ChangeDetectionStrategy.Eager,
     standalone: false
 })
 export class SpinnerComponent implements OnInit, OnDestroy {

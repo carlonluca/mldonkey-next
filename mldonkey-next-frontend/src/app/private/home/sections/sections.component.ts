@@ -21,12 +21,13 @@
  * Company: -
  * Date:    2023.12.03
  */
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 
 @Component({
     selector: 'app-sections',
     templateUrl: './sections.component.html',
     styleUrls: ['./sections.component.scss'],
+    changeDetection: ChangeDetectionStrategy.Eager,
     standalone: false
 })
 export class SectionsComponent {

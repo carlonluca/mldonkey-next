@@ -16,11 +16,12 @@
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
 
-import { AfterViewInit, Component, ElementRef, Renderer2, inject } from '@angular/core'
+import { AfterViewInit, Component, ElementRef, Renderer2, inject, ChangeDetectionStrategy } from '@angular/core'
 
 @Component({
     selector: 'app-turtle-icon',
     templateUrl: '../../../assets/turtle.svg',
+    changeDetection: ChangeDetectionStrategy.Eager,
     standalone: false
 })
 export class TurtleIconComponent implements AfterViewInit {

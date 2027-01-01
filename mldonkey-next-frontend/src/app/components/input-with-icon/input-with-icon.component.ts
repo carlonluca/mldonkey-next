@@ -16,13 +16,14 @@
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
 
-import { Component, EventEmitter, Input, Output } from '@angular/core'
+import { Component, EventEmitter, Input, Output, ChangeDetectionStrategy } from '@angular/core'
 import { IconDefinition } from '@fortawesome/free-solid-svg-icons'
 
 @Component({
     selector: 'app-input-with-icon',
     templateUrl: './input-with-icon.component.html',
     styleUrls: ['./input-with-icon.component.scss'],
+    changeDetection: ChangeDetectionStrategy.Eager,
     standalone: false
 })
 export class InputWithIconComponent {

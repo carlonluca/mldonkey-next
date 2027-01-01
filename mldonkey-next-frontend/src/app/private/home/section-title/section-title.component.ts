@@ -21,13 +21,14 @@
  * Company: -
  * Date:    2023.12.03
  */
-import { Component, Input } from '@angular/core'
+import { Component, Input, ChangeDetectionStrategy } from '@angular/core'
 import { IconDefinition, faQuestion } from '@fortawesome/free-solid-svg-icons'
 
 @Component({
     selector: 'app-section-title',
     templateUrl: './section-title.component.html',
     styleUrls: ['./section-title.component.scss'],
+    changeDetection: ChangeDetectionStrategy.Eager,
     standalone: false
 })
 export class SectionTitleComponent {

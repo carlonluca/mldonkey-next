@@ -22,7 +22,7 @@
  * Date: 2024.09.05
  */
 
-import { Component, Input } from '@angular/core';
+import { Component, Input, ChangeDetectionStrategy } from '@angular/core';
 import { faArrowDown, faArrowUp, faPause } from '@fortawesome/free-solid-svg-icons';
 import { MLMsgFromDownloadState } from 'src/app/data/MLDownloadFileInfo';
 
@@ -30,6 +30,7 @@ import { MLMsgFromDownloadState } from 'src/app/data/MLDownloadFileInfo';
     selector: 'app-speed-indicator',
     templateUrl: './speed-indicator.component.html',
     styleUrl: './speed-indicator.component.scss',
+    changeDetection: ChangeDetectionStrategy.Eager,
     standalone: false
 })
 export class SpeedIndicatorComponent {

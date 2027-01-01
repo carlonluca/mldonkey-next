@@ -22,7 +22,7 @@
  * Date:    2025.10.07
  */
 
-import { Component, inject, OnDestroy } from '@angular/core'
+import { Component, inject, OnDestroy, ChangeDetectionStrategy } from '@angular/core'
 import { MatTableDataSource } from '@angular/material/table'
 import { faArrowDown, faArrowUp, faBed, faUpload } from '@fortawesome/free-solid-svg-icons'
 import { interval } from 'rxjs'
@@ -37,6 +37,7 @@ import { MLClientInfo, UploadsService } from 'src/app/services/uploads.service'
     selector: 'app-upload',
     standalone: false,
     templateUrl: './upload.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
     styleUrl: './upload.component.scss'
 })
 export class UploadComponent implements OnDestroy {

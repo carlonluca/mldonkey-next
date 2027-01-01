@@ -16,7 +16,7 @@
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
 
-import { Component, OnDestroy, OnInit, inject } from '@angular/core'
+import { Component, OnDestroy, OnInit, inject, ChangeDetectionStrategy } from '@angular/core'
 import { MLSubscriptionSet } from 'src/app/core/MLSubscriptionSet'
 import { ConsoleService } from 'src/app/services/console.service'
 import { WebSocketService } from 'src/app/websocket-service.service'
@@ -27,6 +27,7 @@ import { MLMsgToConsoleCommand } from 'src/app/msg/MLMsgConsole'
     selector: 'app-console',
     templateUrl: './console.component.html',
     styleUrls: ['./console.component.scss'],
+    changeDetection: ChangeDetectionStrategy.Eager,
     standalone: false
 })
 export class ConsoleComponent implements OnInit, OnDestroy {

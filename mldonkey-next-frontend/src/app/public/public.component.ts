@@ -22,7 +22,7 @@
  * Date:    2023.08.14
  */
 
-import { Component, OnDestroy, OnInit, inject } from '@angular/core'
+import { Component, OnDestroy, OnInit, inject, ChangeDetectionStrategy } from '@angular/core'
 import { MLConnectionState, WebSocketService } from '../websocket-service.service'
 import { SpinnerService } from '../services/spinner.service'
 import { ActivatedRoute, Router } from '@angular/router'
@@ -45,6 +45,7 @@ declare global {
     selector: 'app-public',
     templateUrl: './public.component.html',
     styleUrls: ['./public.component.scss'],
+    changeDetection: ChangeDetectionStrategy.Eager,
     standalone: false
 })
 export class PublicComponent implements OnInit, OnDestroy {

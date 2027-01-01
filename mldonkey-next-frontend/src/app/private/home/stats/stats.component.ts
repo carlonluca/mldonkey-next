@@ -22,7 +22,7 @@
  * Date:    2024.11.20
  */
 
-import { Component, inject } from '@angular/core'
+import { Component, inject, ChangeDetectionStrategy } from '@angular/core'
 import { MatTableDataSource } from '@angular/material/table'
 import { faPlug, faPlugCircleXmark } from '@fortawesome/free-solid-svg-icons'
 import { MLNetworkSummaryModel, StatsService } from 'src/app/services/stats.service'
@@ -35,6 +35,7 @@ import { EChartsOption, LegendComponentOption } from 'echarts/types/dist/echarts
     selector: 'app-stats',
     templateUrl: './stats.component.html',
     styleUrls: ['./stats.component.scss'],
+    changeDetection: ChangeDetectionStrategy.Eager,
     standalone: false
 })
 export class StatsComponent {

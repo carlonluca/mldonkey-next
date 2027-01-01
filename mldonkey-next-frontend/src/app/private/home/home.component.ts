@@ -21,7 +21,7 @@
  * Company: -
  * Date: 14.08.2023
  */
-import { Component, VERSION, ViewChild, inject } from '@angular/core'
+import { Component, VERSION, ViewChild, inject, ChangeDetectionStrategy } from '@angular/core'
 import { Router } from '@angular/router'
 import {
     faDownload,
@@ -62,6 +62,7 @@ import { UploadsService } from 'src/app/services/uploads.service'
     selector: 'app-home',
     templateUrl: './home.component.html',
     styleUrls: ['./home.component.scss'],
+    changeDetection: ChangeDetectionStrategy.Eager,
     standalone: false
 })
 export class HomeComponent {

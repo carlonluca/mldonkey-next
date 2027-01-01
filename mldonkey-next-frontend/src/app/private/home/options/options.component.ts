@@ -1,4 +1,4 @@
-import { AfterViewInit, Component, QueryList, ViewChildren, inject } from '@angular/core'
+import { AfterViewInit, Component, QueryList, ViewChildren, inject, ChangeDetectionStrategy } from '@angular/core'
 import { OptionsService } from 'src/app/services/options.service'
 import { OptionSectionComponent } from './option-section/option-section.component'
 import { MLStringPair } from 'src/app/core/MLUtils'
@@ -9,6 +9,7 @@ import { MLMsgToSaveOptions } from 'src/app/msg/MLMsgOptions'
     selector: 'app-options',
     templateUrl: './options.component.html',
     styleUrls: ['./options.component.scss'],
+    changeDetection: ChangeDetectionStrategy.Eager,
     standalone: false
 })
 export class OptionsComponent implements AfterViewInit {

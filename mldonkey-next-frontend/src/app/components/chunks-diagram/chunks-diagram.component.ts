@@ -22,12 +22,13 @@
  * Date:    2025.04.06
  */
 
-import { AfterViewInit, Component, ElementRef, Input, OnChanges, SimpleChanges, ViewChild } from '@angular/core'
+import { AfterViewInit, Component, ElementRef, Input, OnChanges, SimpleChanges, ViewChild, ChangeDetectionStrategy } from '@angular/core'
 
 @Component({
     selector: 'app-chunks-diagram',
     templateUrl: './chunks-diagram.component.html',
     styleUrl: './chunks-diagram.component.scss',
+    changeDetection: ChangeDetectionStrategy.Eager,
     standalone: false
 })
 export class ChunksDiagramComponent implements AfterViewInit, OnChanges {

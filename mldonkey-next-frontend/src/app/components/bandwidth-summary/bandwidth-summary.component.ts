@@ -16,7 +16,7 @@
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
 
-import { Component, inject, OnDestroy, OnInit } from '@angular/core'
+import { Component, inject, OnDestroy, OnInit, ChangeDetectionStrategy } from '@angular/core'
 import { faArrowDown, faArrowUp } from '@fortawesome/free-solid-svg-icons'
 import { MLSubscriptionSet } from 'src/app/core/MLSubscriptionSet'
 import { MLMsgFromClientStats } from 'src/app/msg/MLMsgClientStats'
@@ -27,6 +27,7 @@ import { UploadsService } from 'src/app/services/uploads.service'
     selector: 'app-bandwidth-summary',
     templateUrl: './bandwidth-summary.component.html',
     styleUrl: './bandwidth-summary.component.scss',
+    changeDetection: ChangeDetectionStrategy.Eager,
     standalone: false
 })
 export class BandwidthSummaryComponent implements OnInit, OnDestroy {

@@ -21,7 +21,7 @@
  * Company: -
  * Date:    2023.11.19
  */
-import { AfterViewInit, Component, OnDestroy, OnInit, ViewChild, inject } from '@angular/core'
+import { AfterViewInit, Component, OnDestroy, OnInit, ViewChild, inject, ChangeDetectionStrategy } from '@angular/core'
 import { WebSocketService } from 'src/app/websocket-service.service'
 import { SearchesService } from 'src/app/services/searches.service'
 import { uiLogger } from 'src/app/core/MLLogger'
@@ -51,6 +51,7 @@ import { MLQueryNode } from 'src/app/data/MLSearchQuery'
     selector: 'app-search',
     templateUrl: './search.component.html',
     styleUrls: ['./search.component.scss'],
+    changeDetection: ChangeDetectionStrategy.Eager,
     standalone: false
 })
 export class SearchComponent implements AfterViewInit, OnInit, OnDestroy {

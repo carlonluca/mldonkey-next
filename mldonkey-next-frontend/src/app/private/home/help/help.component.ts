@@ -22,13 +22,14 @@
  * Date:    2025.01.03
  */
 
-import { Component, inject } from '@angular/core';
+import { Component, inject, ChangeDetectionStrategy } from '@angular/core';
 import { ConsoleService } from 'src/app/services/console.service';
 
 @Component({
     selector: 'app-help',
     imports: [],
     templateUrl: './help.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
     styleUrl: './help.component.scss'
 })
 export class HelpComponent {

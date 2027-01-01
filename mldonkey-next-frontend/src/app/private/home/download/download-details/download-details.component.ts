@@ -22,7 +22,7 @@
  * Date:    2025.04.02
  */
 
-import { Component, OnDestroy, OnInit, inject } from '@angular/core'
+import { Component, OnDestroy, OnInit, inject, ChangeDetectionStrategy } from '@angular/core'
 import { MatTableDataSource } from '@angular/material/table'
 import { ActivatedRoute } from '@angular/router'
 import { MLNetworkManager } from 'src/app/core/MLNetworkManager'
@@ -57,6 +57,7 @@ class SpeedSample {
     selector: 'app-download-details',
     templateUrl: './download-details.component.html',
     styleUrl: './download-details.component.scss',
+    changeDetection: ChangeDetectionStrategy.Eager,
     standalone: false
 })
 export class DownloadDetailsComponent implements OnInit, OnDestroy {

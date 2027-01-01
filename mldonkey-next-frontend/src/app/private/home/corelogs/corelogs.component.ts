@@ -21,7 +21,7 @@
  * Company: -
  * Date: 2024.07.07
  */
-import { Component, ElementRef, OnDestroy, OnInit, ViewChild, Renderer2, inject } from '@angular/core'
+import { Component, ElementRef, OnDestroy, OnInit, ViewChild, Renderer2, inject, ChangeDetectionStrategy } from '@angular/core'
 import { interval } from 'rxjs'
 import { webSocket, WebSocketSubject } from 'rxjs/webSocket'
 import { environment } from 'src/environments/environment'
@@ -58,6 +58,7 @@ class LogLine {
     selector: 'app-corelogs',
     templateUrl: './corelogs.component.html',
     styleUrls: ['./corelogs.component.scss'],
+    changeDetection: ChangeDetectionStrategy.Eager,
     standalone: false
 })
 export class CorelogsComponent implements OnInit, OnDestroy {

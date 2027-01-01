@@ -16,7 +16,7 @@
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
 
-import { EventEmitter, Component, Input, OnInit, Output, ViewChildren, QueryList, inject } from '@angular/core'
+import { EventEmitter, Component, Input, OnInit, Output, ViewChildren, QueryList, inject, ChangeDetectionStrategy } from '@angular/core'
 import { MatTableDataSource } from '@angular/material/table'
 import { MLMsgFromAddSectionOption } from 'src/app/msg/MLMsgOptions'
 import { UiServiceService } from 'src/app/services/ui-service.service'
@@ -65,6 +65,7 @@ class OptionItem extends MLMsgFromAddSectionOption {
     selector: 'app-option-section',
     templateUrl: './option-section.component.html',
     styleUrls: ['./option-section.component.scss'],
+    changeDetection: ChangeDetectionStrategy.Eager,
     standalone: false
 })
 export class OptionSectionComponent implements OnInit {

@@ -23,7 +23,7 @@
  */
 
 import { SelectionModel } from '@angular/cdk/collections'
-import { Component, ViewChild, AfterViewInit, OnInit, OnDestroy, inject } from '@angular/core'
+import { Component, ViewChild, AfterViewInit, OnInit, OnDestroy, inject, ChangeDetectionStrategy } from '@angular/core'
 import { MatSort, MatSortable, Sort } from '@angular/material/sort'
 import { MatTableDataSource } from '@angular/material/table'
 import { interval } from 'rxjs'
@@ -57,6 +57,7 @@ import { MLMsgToConsoleCommand } from 'src/app/msg/MLMsgConsole'
     selector: 'app-download',
     templateUrl: './download.component.html',
     styleUrls: ['./download.component.scss'],
+    changeDetection: ChangeDetectionStrategy.Eager,
     standalone: false
 })
 export class DownloadComponent implements AfterViewInit, OnInit, OnDestroy {
